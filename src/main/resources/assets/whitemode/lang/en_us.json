@@ -1,0 +1,12 @@
+{
+  "item.whitemode.glass_sword": "White Glass Sword",
+  "key.categories.whitemode": "White Mode",
+  "key.whitemode.dimension": "Choose Dimension",
+  "key.whitemode.special": "Skill (hold)",
+  "death.attack.whitemode.blade": "%1$s was cut apart by %2$s",
+  "key.whitemode.side": "Swap Camera Side",
+  "key.whitemode.block": "Guard / Parry",
+  "key.whitemode.summon": "Summon / Remove the World Ender",
+  "entity.whitemode.world_ender": "The World Ender",
+  "death.attack.whitemode.boss": "%1$s was ended by %2$s"
+}
